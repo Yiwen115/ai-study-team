@@ -1,0 +1,256 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#f7f5f0">
+<title>與特教生共學｜消弭教育隔閡</title>
+<style>
+:root{--ink:#242b38;--muted:#778091;--paper:#f7f5f0;--white:#fff;--blue:#526d9b;--blue2:#e8edf5;--lav:#eeeaf5;--pink:#f5e8e8;--line:#e8e5df;--gold:#d8bd83;--green:#e8efe9;--shadow:0 14px 40px rgba(40,48,65,.07)}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font-family:Inter,"Noto Sans TC","Microsoft JhengHei",sans-serif;line-height:1.7}
+a{color:inherit;text-decoration:none}button,input,textarea,select{font:inherit}
+.top{position:sticky;top:0;z-index:20;background:rgba(247,245,240,.92);backdrop-filter:blur(16px);border-bottom:1px solid var(--line)}
+.nav{max-width:1180px;margin:auto;padding:13px 24px;display:flex;align-items:center;gap:24px}.brand{font-weight:800;letter-spacing:.08em;color:var(--blue);white-space:nowrap}.navlinks{display:flex;gap:8px;flex-wrap:wrap;margin-left:auto}.navlinks button{border:0;background:transparent;color:#697386;padding:8px 11px;border-radius:20px;cursor:pointer;font-size:13px}.navlinks button.active,.navlinks button:hover{background:var(--blue2);color:var(--blue)}
+main{max-width:1180px;margin:auto;padding:34px 24px 80px}.page{display:none}.page.active{display:block;animation:fade .25s ease}@keyframes fade{from{opacity:.3;transform:translateY(5px)}to{opacity:1;transform:none}}
+.hero{padding:68px 7%;border-radius:30px;background:linear-gradient(120deg,#e9edf5 0%,#f1edf4 54%,#f5e9e6 100%);position:relative;overflow:hidden;min-height:340px;display:flex;align-items:center}.hero:after{content:"";position:absolute;width:310px;height:310px;border:1px solid rgba(82,109,155,.18);border-radius:50%;right:5%;top:12%;box-shadow:0 0 0 32px rgba(255,255,255,.18),0 0 0 65px rgba(255,255,255,.12)}.hero-inner{position:relative;z-index:1;max-width:640px}.eyebrow{font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--blue);font-weight:800}.hero h1{font-size:clamp(32px,5vw,56px);line-height:1.2;margin:15px 0 18px;letter-spacing:.03em}.hero p{font-size:16px;color:#5e6878;max-width:590px}.actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:25px}.btn{border:0;border-radius:24px;padding:11px 19px;background:var(--blue);color:white;cursor:pointer;font-weight:700;font-size:13px}.btn.light{background:white;color:var(--blue);border:1px solid #d9dfeb}.btn.ghost{background:var(--blue2);color:var(--blue)}.section-head{display:flex;align-items:end;justify-content:space-between;gap:18px;margin:42px 0 18px}.section-head h2{font-size:25px;margin:0;letter-spacing:.03em}.section-head p{margin:4px 0 0;color:var(--muted);font-size:13px}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.card{background:var(--white);border:1px solid var(--line);border-radius:20px;padding:22px;box-shadow:var(--shadow)}.card h3{margin:8px 0;font-size:17px}.card p{font-size:13px;color:#6d7685;margin:6px 0}.num{font-size:11px;letter-spacing:.12em;color:var(--blue);font-weight:800}.pill{display:inline-block;padding:4px 10px;border-radius:20px;background:var(--blue2);color:var(--blue);font-size:11px;margin:3px 4px 3px 0}.soft{background:#fbfaf7;border:1px solid var(--line);border-radius:18px;padding:20px}.split{display:grid;grid-template-columns:1fr 1fr;gap:18px}.stat{font-size:29px;font-weight:800;color:var(--blue)}.muted{color:var(--muted)}.small{font-size:12px;color:var(--muted)}.tabs{display:flex;gap:8px;flex-wrap:wrap;margin:20px 0}.tabs button{border:1px solid var(--line);background:white;border-radius:20px;padding:8px 13px;color:#697386;cursor:pointer;font-size:13px}.tabs button.active{background:var(--blue);color:white;border-color:var(--blue)}
+.tool-layout{display:grid;grid-template-columns:280px 1fr;gap:18px}.tool-menu button{display:block;width:100%;text-align:left;padding:13px;border:0;border-radius:12px;background:transparent;cursor:pointer;color:#596476}.tool-menu button.active{background:var(--blue2);color:var(--blue);font-weight:700}.field{width:100%;border:1px solid #dddfe5;border-radius:12px;padding:12px;background:#fff;color:var(--ink);margin:6px 0 12px}.field:focus{outline:2px solid #cbd6e8}.scenario{display:grid;grid-template-columns:1fr 1.1fr;gap:18px}.scenario-list{display:grid;gap:9px}.scenario-list button{border:1px solid var(--line);background:white;border-radius:14px;padding:13px;text-align:left;cursor:pointer}.scenario-list button.active{border-color:#aebbd0;background:var(--blue2)}.scenario-detail h3{margin-top:0}.bullet{padding-left:20px;color:#586274;font-size:14px}.bullet li{margin:7px 0}.chatbox{background:#fff;border:1px solid var(--line);border-radius:20px;overflow:hidden}.chat-head{padding:17px 20px;background:var(--blue2);display:flex;justify-content:space-between;align-items:center}.messages{height:390px;overflow:auto;padding:18px;display:flex;flex-direction:column;gap:12px}.bubble{max-width:86%;padding:12px 15px;border-radius:16px;font-size:14px;white-space:pre-wrap}.bubble.ai{background:#f1f2f5;align-self:flex-start}.bubble.user{background:var(--blue);color:white;align-self:flex-end}.chat-input{display:flex;gap:8px;padding:14px;border-top:1px solid var(--line)}.chat-input textarea{flex:1;resize:vertical;min-height:46px;max-height:130px;border:1px solid var(--line);border-radius:12px;padding:10px}.quiz-option{display:block;width:100%;text-align:left;background:white;border:1px solid var(--line);border-radius:12px;padding:12px;margin:8px 0;cursor:pointer}.quiz-option.selected{border-color:var(--blue);background:var(--blue2)}.result{padding:14px;border-radius:12px;background:var(--green);margin-top:12px;font-size:14px}.footer{border-top:1px solid var(--line);padding:25px 24px;text-align:center;color:#8a909b;font-size:12px}.modebar{display:flex;gap:8px;flex-wrap:wrap;margin:12px 0}.modebar button{border:1px solid var(--line);background:#fff;border-radius:18px;padding:8px 12px;cursor:pointer;color:#657084;font-size:12px}.modebar button.active{background:var(--blue2);border-color:#b9c7dd;color:var(--blue);font-weight:700}.taskline{display:grid;grid-template-columns:1.4fr 1fr 1fr .8fr auto;gap:8px;align-items:center}.taskline .field{margin:4px 0}.status{border-radius:10px;padding:8px;border:1px solid var(--line);background:white}.reflection textarea{min-height:85px}.hint{font-size:12px;color:var(--muted);margin-top:4px}
+@media(max-width:850px){.taskline{grid-template-columns:1fr 1fr}.nav{align-items:flex-start;flex-direction:column;gap:8px}.navlinks{margin:0}.grid{grid-template-columns:1fr 1fr}.tool-layout,.scenario,.split{grid-template-columns:1fr}.hero{padding:42px 7%}.hero:after{right:-20%;opacity:.5}}
+@media(max-width:560px){.taskline{grid-template-columns:1fr}.taskline .field{margin:2px 0}main{padding:20px 14px 60px}.grid{grid-template-columns:1fr}.nav{padding:10px 14px}.navlinks{gap:2px}.navlinks button{padding:6px 8px;font-size:12px}.section-head{margin-top:30px}.hero{min-height:300px}.hero h1{font-size:34px}}
+.checkrow{display:flex;gap:18px;flex-wrap:wrap;margin:8px 0 18px}.checkrow label{font-size:14px}.form-task{display:grid;grid-template-columns:1.3fr 1fr 1fr 1fr;gap:8px}.form-task .field{margin:4px 0}.assignment-form h3{margin-top:22px;border-bottom:1px solid var(--line);padding-bottom:7px}.assignment-form label{display:block;font-size:14px;font-weight:600}.assignment-form textarea{font-weight:400}.assignment-form .split label{min-width:0}@media(max-width:650px){.form-task{grid-template-columns:1fr 1fr}}
+</style>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;800&display=swap" rel="stylesheet"><link rel="stylesheet" href="theme.css"></head>
+<body>
+<header class="top"><nav class="nav">
+<div class="brand">共學學習平台 <span class="small">/ INCLUSIVE LEARNING</span></div>
+<div class="navlinks" id="navlinks">
+<button data-page="home" class="active">首頁</button><button data-page="learn">認識 ADHD</button><button data-page="tools">AI 共學工具</button><button data-page="scenarios">情境練習</button><button data-page="quiz">知識檢核</button><button data-page="workspace">合作工作區</button><button data-page="workshop">共學實作</button><button data-page="assignments">作業中心</button><button data-page="chat">AI 共學夥伴</button><button data-page="resources">教材資源</button>
+</div></nav></header>
+<main>
+<section id="home" class="page active">
+<div class="hero"><div class="hero-inner"><div class="eyebrow">AI 助攻特教共學，合作無間！</div>
+<h1>與特教生共學：<br>消弭教育隔閡</h1>
+<p>理解不同的學習需求，讓合作不再只是分工，而是每個人都能被聽見、被理解，也能找到參與的位置。</p>
+<span class="pill">SDGs 4 優質教育</span><span class="pill">翻轉學習</span><span class="pill">三大 AI 輔助功能</span><div class="actions"><button class="btn" onclick="go('learn')">開始認識共學</button><button class="btn light" onclick="go('assignments')">填寫課程作業</button><button class="btn light" onclick="go('chat')">進入 AI 共學聊天室</button></div></div></div>
+<div class="section-head"><div><h2>從理解到實踐</h2><p>依照課程三個單元，循序建立友善共學能力</p></div></div>
+<div class="grid">
+<div class="card"><div class="num">01 / UNDERSTAND</div><h3>認識 ADHD</h3><p>從課堂情境、常見迷思與真實想法出發，理解行為背後可能遇到的困難。</p><button class="btn ghost" onclick="go('learn')">進入單元</button></div>
+<div class="card"><div class="num">02 / USE AI</div><h3>學會使用共學工具</h3><p>用任務拆解、友善溝通與思緒整理，降低合作過程中的卡關。</p><button class="btn ghost" onclick="go('tools')">查看工具</button></div>
+<div class="card"><div class="num">03 / PRACTICE</div><h3>實際體驗共學</h3><p>透過兩輪合作任務，觀察溝通與分工的差異，將方法帶回日常小組。</p><button class="btn ghost" onclick="go('workshop')">查看實作流程</button></div><div class="card"><div class="num">04 / COLLABORATE</div><h3>AI 合作工作區</h3><p>把討論內容轉成任務、負責人、期限與進度，留下可執行的合作紀錄。</p><button class="btn ghost" onclick="go('workspace')">開啟工作區</button></div>
+</div>
+<div class="section-head"><div><h2>學習地圖</h2><p>單元一 15 分鐘 → 單元二 18 分鐘 → 單元三 40 分鐘。勾選完成項目，進度存在此瀏覽器。</p></div><span class="pill" id="pgText">0 / 6</span></div><div class="card"><div class="bar"><i id="pgBar"></i></div><div class="steps" id="steps"></div></div>
+<div class="section-head"><div><h2>為什麼需要友善共學？</h2><p>企畫書前期問卷結果（共 13 位填答者）</p></div></div>
+<div class="grid">
+<div class="card"><div class="stat">76.9%</div><h3>期待即時語音轉文字或溝通輔助</h3><p>顯示學習者重視溝通支持；語音功能可作為後續擴充方向。</p></div>
+<div class="card"><div class="stat">46.2%</div><h3>期待優勢分析與分工建議</h3><p>分工應參考每位組員自願分享的能力、偏好與可投入時間。</p></div>
+<div class="card"><div class="stat">2.15 / 5</div><h3>對特殊教育需求的自評認識</h3><p>多數填答者自評認識程度偏低，課程先從理解與破除迷思開始。</p></div>
+</div>
+<div class="soft" style="margin-top:20px"><b>共學提醒</b><p class="muted">不要急著替一個人下結論。先描述你觀察到的狀況，再詢問：「我怎麼做，對你比較有幫助？」</p></div>
+</section>
+
+<section id="learn" class="page">
+<div class="eyebrow">UNIT 01 · UNDERSTAND</div><div class="section-head"><div><h2>特殊生的世界是怎麼樣？</h2><p>認識 ADHD 的可能特質，也理解每個人的經驗並不相同。</p></div><span class="pill">課前微課程｜15 分鐘</span></div>
+<div class="grid">
+<div class="card"><div class="num">01 / 情境觀察</div><h3>注意力切換困難</h3><p>討論報告時，容易被旁邊聲音、手機或其他刺激吸引，可能漏聽部分內容。</p></div>
+<div class="card"><div class="num">02 / 情境觀察</div><h3>起步困難</h3><p>面對空白文件或大型任務，不知道第一步該做什麼，遲遲無法開始。</p></div>
+<div class="card"><div class="num">03 / 情境觀察</div><h3>思緒跳躍</h3><p>討論中突然提出新點子，想法有價值，但團隊可能需要協助整理與聚焦。</p></div>
+</div>
+<div class="section-head"><div><h2>破解常見迷思</h2><p>先理解行為背後的困難，不用單一表現替人貼標籤。</p></div></div>
+<div class="split">
+<div class="soft"><span class="pill">迷思</span><h3>「他只是懶、不夠自律？」</h3><p>容易分心、沒有頭緒或遲遲無法開始，不代表一個人不努力。明確步驟與環境支持可能比責備更有幫助。</p></div>
+<div class="soft"><span class="pill">迷思</span><h3>「分心就是 ADHD？」</h3><p>不能。偶爾分心很常見，是否為 ADHD 需要由專業人員進行綜合評估，不能從單一情境判斷。</p></div>
+</div>
+<div class="section-head"><div><h2>認識三個面向</h2><p>以下是教材中的概念整理，不代表每位 ADHD 學生都會出現相同表現。</p></div></div>
+<div class="grid">
+<div class="card"><h3>注意力不集中</h3><p>可能容易漏聽步驟、忘記交辦事項，或在多重刺激下較難維持注意。</p></div>
+<div class="card"><h3>過動</h3><p>可能坐不住、話多，或常需要起身活動。</p></div>
+<div class="card"><h3>衝動</h3><p>可能急著插話，或較難等待輪流。</p></div>
+</div>
+<div class="soft" style="margin-top:20px"><h3>可以先問的一句話</h3><p style="font-size:20px;color:var(--blue);font-weight:700">「我怎麼做，對你比較有幫助？」</p><p class="small">少一點誤解與貼標籤，多一點耐心與體諒。</p></div>
+<div class="section-head"><div><h2>1-2　ADHD 學生的真實想法</h2><p>觀看訪談後，試著站在對方的角度思考。</p></div><span class="pill">約 5 分鐘</span></div>
+<div class="split"><div class="card"><div class="num">INTERVIEW</div><h3>真實心聲訪談</h3><video id="intVideo" controls preload="none" src="interview.mp4" style="width:100%;border-radius:16px;display:none" onloadedmetadata="this.style.display='block';this.nextElementSibling.style.display='none'"></video><p class="muted">訪談影片上傳後顯示於此：將檔案命名為 interview.mp4，放在網站根目錄即可。</p></div>
+<div class="card"><h3>觀看時可以留意</h3><ul class="bullet"><li>他們在分組時最常出現哪些內心困擾？（例如害怕拖累同儕、資訊過載而恍神）</li><li>他們期待同儕提供什麼支持？</li></ul><label>同理心反思：我對夥伴受挫原因的理解，以及我願意怎麼支持<textarea id="empathy" class="field" rows="4"></textarea></label><button class="btn light" id="empSave">儲存反思</button> <span class="hint" id="empSt"></span></div></div>
+</section>
+
+<section id="tools" class="page">
+<div class="eyebrow">UNIT 02 · AI TOOLKIT</div><div class="section-head"><div><h2>AI 共學系統核心功能</h2><p>針對任務啟動、思緒整理與溝通卡關，選擇適合的支持工具。</p></div><span class="pill">課前微課程｜18 分鐘</span></div>
+<div class="tool-layout"><div class="card tool-menu" id="toolmenu">
+<button class="active" data-tool="task_splitter">01　任務拆解器</button><button data-tool="kind_rephrase">02　友善蒟蒻翻譯</button><button data-tool="idea_organizer">03　思緒結構整理器</button>
+</div><div class="card" id="tooldetail"></div></div>
+<div class="section-head"><div><h2>如何選擇功能？</h2><p>先判斷目前的合作阻礙，再選擇最適合的工具。</p></div></div>
+<div class="grid">
+<div class="card"><h3>任務不知道怎麼開始</h3><p>把大任務切成 5–15 分鐘可完成的小步驟。</p><span class="pill">任務拆解器</span></div>
+<div class="card"><h3>討論過度發散離題</h3><p>保留點子，依主題分類並整理成架構。</p><span class="pill">思緒結構整理器</span></div>
+<div class="card"><h3>提醒進度怕冒犯組員</h3><p>將指責式句子轉為共同目標、具體需求與支持邀請。</p><span class="pill">友善蒟蒻翻譯</span></div>
+</div>
+<div class="section-head"><div><h2>三大情境示範</h2><p>以「SDGs 永續校園減碳提案」為例。</p></div></div>
+<div class="grid"><div class="card"><div class="num">示範一 · 任務拆解器</div><h3>把「不知道怎麼開始」拆成下一步</h3><div class="flow"><span>列出想改善的校園問題</span><span>找兩個可觀察數據</span><span>選定一個切入點</span><span>寫出一句主張</span></div></div>
+<div class="card"><div class="num">示範二 · 思緒結構整理器</div><h3>把發散點子變成大綱</h3><p class="muted">綠屋頂、垃圾分類宣導、校園節電挑戰賽、節能設備汰換、數據追蹤公開……</p><div class="flow"><span>問題</span><span>方案</span><span>執行</span><span>成效</span></div></div>
+<div class="card"><div class="num">示範三 · 友善蒟蒻翻譯</div><h3>提醒進度也保留尊重</h3><div class="bad-s">你怎麼還沒做？</div><p class="small">可能讓對方感到被責備、焦慮，甚至想逃避</p><div class="good-s">我們打算今天先把大綱定下來，你要不要先挑一塊比較好下手的？卡住的話我們可以一起順一下！</div></div></div>
+<div class="card" id="matchBox" style="margin-top:18px"></div>
+</section>
+
+<section id="scenarios" class="page">
+<div class="eyebrow">REAL-LIFE TEAMWORK</div><div class="section-head"><div><h2>共學情境練習室</h2><p>從大學分組常見的合作卡關開始，練習理解原因與選擇支持方式。</p></div><span class="pill">8 個情境</span></div>
+<div class="scenario"><div class="scenario-list" id="scenarioList"></div><div class="card scenario-detail" id="scenarioDetail"></div></div>
+</section>
+
+<section id="quiz" class="page">
+<div class="eyebrow">LEARNING CHECK</div><div class="section-head"><div><h2>知識檢核</h2><p>確認你是否理解 ADHD 迷思、三大工具與共學策略。</p></div></div>
+<div class="card" id="quizbox"></div>
+</section>
+
+<section id="workspace" class="page">
+<div class="eyebrow">TEAMWORK DESK · PLAN TOGETHER</div><div class="section-head"><div><h2>AI 合作工作區</h2><p>把 AI 討論結果轉成小組能共同確認、修改與執行的任務清單。</p></div><span class="pill">可在本機暫存</span></div>
+<div class="split"><div class="card"><h3>先對齊小組目標</h3><label>這次要完成什麼？<textarea id="wsGoal" class="field" rows="3" placeholder="例如：完成一份永續校園減碳提案"></textarea></label><label>組員自願分享的優勢、偏好或可協助事項<textarea id="wsStrengths" class="field" rows="4" placeholder="例如：A 擅長資料搜尋；B 喜歡做簡報；C 可以協助統整。請先尊重每位組員意願"></textarea></label><label>目前可用時間<input id="wsTime" class="field" placeholder="例如：本週三前，每人約 2 小時"></label><div class="actions"><button class="btn" onclick="askAIForPlan()">請 AI 協助規劃分工</button><button class="btn light" onclick="saveWorkspace()">儲存工作區</button></div><p id="wsStatus" class="hint">資料只暫存在目前瀏覽器，不會自動分享給其他組員。</p></div>
+<div class="card"><h3>合作前先確認</h3><ul class="bullet"><li>每位組員是否知道共同目標？</li><li>任務是否拆成清楚、可開始的小步驟？</li><li>分工是否參考組員意願，而非替別人貼標籤？</li><li>期限與完成標準是否明確？</li><li>組員是否知道遇到困難時如何提出需求？</li></ul><div class="soft"><b>AI 使用原則</b><p class="small">AI 提供的是討論草案。請由組員共同確認、修改與決定，不讓 AI 代替團隊分配工作。</p></div></div></div>
+<div class="section-head"><div><h2>小組任務看板</h2><p>可以手動新增、修改與更新進度；列印前請確認內容。</p></div></div><div class="card"><div id="wsTasks"></div><div class="actions"><button class="btn ghost" onclick="addWorkspaceTask()">＋ 新增任務</button><button class="btn light" onclick="saveWorkspace()">儲存變更</button><button class="btn" onclick="window.print()">列印／另存 PDF</button></div></div>
+</section>
+
+<section id="workshop" class="page">
+<div class="eyebrow">UNIT 03 · PRACTICE</div><div class="section-head"><div><h2>實際體驗！與特殊生共學</h2><p>透過兩輪遞進式合作體驗，比較不同支持方式對團隊合作的影響。</p></div><span class="pill">課堂工作坊｜40 分鐘</span></div>
+<div class="grid">
+<div class="card"><div class="num">5 MIN</div><h3>活動說明與分組</h3><p>說明合作任務、時間限制與可使用的 AI 工具。</p></div>
+<div class="card"><div class="num">10 MIN · ROUND 1</div><h3>第一次合作體驗</h3><p>一般生組成小組完成任務，記錄遇到的問題與解決方式。</p></div>
+<div class="card"><div class="num">10 MIN · ROUND 2</div><h3>第二次合作體驗</h3><p>與特殊教育學生共同合作，鼓勵使用至少兩項 AI 輔助功能。</p></div>
+</div>
+<div class="section-head"><div><h2>合作經驗比較與反思</h2><p>依企畫書安排：討論 8 分鐘、個人反思 4 分鐘、教師總結 3 分鐘。</p></div></div>
+<div class="card"><h3>小組討論引導</h3><ol class="bullet"><li>兩次合作過程中，溝通與分工方式有何不同？</li><li>合作過程中遇到了哪些困難？</li><li>AI 輔助工具是否有助於改善合作問題？具體改善在哪裡？</li><li>未來遇到類似情境時，可以採取哪些友善合作方式？</li></ol></div>
+<div class="section-head"><div><h2>任務執行步驟與分工表</h2><p>可在課堂中直接填寫，完成後列印或另存。</p></div></div>
+<div class="card">
+<label>小組任務<input class="field" id="taskName" placeholder="例如：提出一項永續校園減碳提案"></label>
+<div id="taskRows"></div><button class="btn ghost" onclick="addTaskRow()">＋ 新增一列</button>
+<button class="btn" onclick="window.print()">列印／另存 PDF</button>
+</div>
+<div class="section-head"><div><h2>個人學習反思</h2><p>呼應第三單元個人反思單；可先在此整理，再自行填寫 Classroom 作業。</p></div></div>
+<div class="card reflection"><label>第一輪合作時，我們遇到什麼困難？<textarea id="ref1" class="field" placeholder="描述實際觀察到的情況"></textarea></label><label>第二輪加入支持工具後，有什麼改變？<textarea id="ref2" class="field" placeholder="請舉出具體例子"></textarea></label><label>AI 哪些建議有幫助？哪些需要修改？<textarea id="ref3" class="field" placeholder="思考 AI 建議是否符合組員實際需求"></textarea></label><label>未來我願意採取的一個友善合作行動是？<textarea id="ref4" class="field" placeholder="寫下一個可實際做到的行動"></textarea></label><button class="btn light" onclick="saveReflection()">儲存反思草稿</button><span id="refStatus" class="hint"></span></div>
+</section>
+
+<section id="assignments" class="page">
+<div class="eyebrow">COURSEWORK · LEARNING RECORDS</div>
+<div class="section-head"><div><h2>作業與學習紀錄</h2><p>直接在網站填寫課堂紀錄，完成後可產生列印版 PDF；草稿會暫存在目前瀏覽器。</p></div></div>
+<div class="soft"><b>使用方式</b><p class="small">選擇作業、填寫內容、按「儲存草稿」或「產生 PDF」。PDF 會附上產生時間與學習紀錄編號。這是個人完成紀錄，不是教師核發的成績、出席證明或正式認證。若 Classroom 有指定正式表單，仍須依教師要求提交。</p><div class="actions"><a class="btn light" href="https://classroom.google.com/c/ODkzNzk5NzQ5NDMy?cjc=2qncllj" target="_blank" rel="noopener">開啟 Google Classroom</a></div></div>
+<div class="grid">
+<div class="card"><div class="num">3-1</div><h3>兩輪遞進式情境體驗</h3><p>小組任務執行與分工表。記錄兩輪合作、第二輪 AI 工具使用及實際任務分配。</p><button class="btn" onclick="showAssignment('a31')">開始填寫</button></div>
+<div class="card"><div class="num">3-2-1</div><h3>小組焦點討論紀錄單</h3><p>比較兩輪合作差異，整理至少兩項影響共學成效的因素及一項 AI 改善方法。</p><button class="btn" onclick="showAssignment('a321')">開始填寫</button></div>
+<div class="card"><div class="num">3-2-2</div><h3>個人學習反思單</h3><p>回顧認知轉變，整理可帶回日常分組的技巧與未來願意實踐的友善行動。</p><button class="btn" onclick="showAssignment('a322')">開始填寫</button></div>
+</div>
+<div class="section-head"><div><h2>課前單元評量與課程回饋</h2><p>保留教師在 Classroom 張貼的正式作業入口。</p></div></div>
+<div class="grid">
+<div class="card"><div class="num">UNIT 01</div><h3>ADHD 認知與同理心反思</h3><p>依課程要求完成行為與迷思辨識，以及訪談後的同理心短答。</p><a class="btn light" href="https://classroom.google.com/c/ODkzNzk5NzQ5NDMy?cjc=2qncllj" target="_blank" rel="noopener">前往 Classroom 作業</a></div>
+<div class="card"><div class="num">UNIT 02</div><h3>分組卡關情境分析測驗</h3><p>完成情境分析、功能配對，並選擇未來想嘗試的 AI 功能。</p><a class="btn light" href="https://classroom.google.com/c/ODkzNzk5NzQ5NDMy?cjc=2qncllj" target="_blank" rel="noopener">前往 Classroom 作業</a></div>
+<div class="card"><div class="num">COURSE FEEDBACK</div><h3>課程整體學習滿意度問卷</h3><p>請依教師張貼的正式問卷題目填答，避免網站自製題目與正式問卷不一致。</p><a class="btn light" href="https://classroom.google.com/c/ODkzNzk5NzQ5NDMy?cjc=2qncllj" target="_blank" rel="noopener">前往 Classroom 問卷</a></div>
+</div>
+<div id="assignmentForms" style="display:none">
+<div class="section-head"><div><h2 id="assignmentTitle">作業填寫</h2><p id="assignmentDesc">完成後可儲存草稿或產生 PDF。</p></div><button class="btn light" onclick="hideAssignment()">返回作業列表</button></div>
+<div class="card assignment-form" id="form-a31" style="display:none">
+<div class="split"><label>小組名稱／代號<input class="field" data-save="a31_group" placeholder="可填組別，不必填個人敏感資料"></label><label>紀錄者（選填）<input class="field" data-save="a31_writer" placeholder="姓名或暱稱"></label></div>
+<label>共同任務主題<input class="field" data-save="a31_topic" placeholder="例如：延續第一輪任務，完成校園減碳提案細化"></label>
+<h3>第一輪｜一般小組合作</h3><label>任務目標與完成內容<textarea class="field" rows="3" data-save="a31_r1goal" placeholder="記錄第一輪原定要完成的成果"></textarea></label><label>執行步驟、分工方式與遇到的困難<textarea class="field" rows="4" data-save="a31_r1detail" placeholder="誰負責什麼、如何討論、遇到哪些卡關"></textarea></label>
+<h3>第二輪｜與特殊教育學生共學</h3><label>延續的任務目標與細化內容<textarea class="field" rows="3" data-save="a31_r2goal" placeholder="記錄新夥伴加入後，如何延續主題並進入細化執行"></textarea></label>
+<label>本輪實際使用的 AI 核心功能（至少勾選兩項）</label><div class="checkrow"><label><input type="checkbox" data-save="a31_tool1"> 任務拆解器</label><label><input type="checkbox" data-save="a31_tool2"> 友善蒟蒻翻譯</label><label><input type="checkbox" data-save="a31_tool3"> 思緒結構整理器</label></div>
+<label>AI 工具如何協助團隊？產生了什麼具體結果？<textarea class="field" rows="4" data-save="a31_ai" placeholder="描述使用哪項功能、解決什麼卡關、結果是否需要修改"></textarea></label>
+<h3>任務執行步驟與分工表</h3><div id="a31Rows"></div><button class="btn light" type="button" onclick="addFormTaskRow()">＋ 新增任務列</button>
+<label>第二輪合作後的觀察與待改善事項<textarea class="field" rows="3" data-save="a31_review" placeholder="記錄溝通、分工、參與方式或下一步"></textarea></label>
+<div class="actions"><button class="btn light" onclick="saveAssignment('a31')">儲存草稿</button><button class="btn" onclick="exportAssignment('a31','3-1 兩輪遞進式情境體驗：小組任務執行與分工表')">產生 PDF</button><a class="btn light" href="https://classroom.google.com/c/ODkzNzk5NzQ5NDMy?cjc=2qncllj" target="_blank" rel="noopener">前往 Classroom 繳交</a></div><p class="hint" id="a31_status"></p>
+</div>
+<div class="card assignment-form" id="form-a321" style="display:none">
+<div class="split"><label>小組名稱／代號<input class="field" data-save="a321_group" placeholder="小組名稱或代號"></label><label>紀錄日期<input type="date" class="field" data-save="a321_date"></label></div>
+<label>一、兩次合作過程中，溝通與分工方式有何不同？<textarea class="field" rows="3" data-save="a321_q1"></textarea></label>
+<label>二、合作過程中遇到了哪些困難？<textarea class="field" rows="3" data-save="a321_q2"></textarea></label>
+<label>三、AI 輔助工具是否有助於改善合作問題？具體改善在哪裡？<textarea class="field" rows="3" data-save="a321_q3"></textarea></label>
+<label>四、未來遇到類似情境時，可以採取哪些友善合作方式？<textarea class="field" rows="3" data-save="a321_q4"></textarea></label>
+<label>歸納至少兩項可能影響共學成效的因素<textarea class="field" rows="3" data-save="a321_factors" placeholder="因素一：……\n因素二：……"></textarea></label>
+<label>提出至少一項運用 AI 輔助工具改善合作問題的方法<textarea class="field" rows="3" data-save="a321_method"></textarea></label>
+<label>本組認為最有幫助的 AI 功能及原因<textarea class="field" rows="3" data-save="a321_best"></textarea></label>
+<div class="actions"><button class="btn light" onclick="saveAssignment('a321')">儲存草稿</button><button class="btn" onclick="exportAssignment('a321','3-2-1 小組焦點討論紀錄單')">產生 PDF</button><a class="btn light" href="https://classroom.google.com/c/ODkzNzk5NzQ5NDMy?cjc=2qncllj" target="_blank" rel="noopener">前往 Classroom 繳交</a></div><p class="hint" id="a321_status"></p>
+</div>
+<div class="card assignment-form" id="form-a322" style="display:none">
+<div class="split"><label>姓名或暱稱（選填）<input class="field" data-save="a322_name"></label><label>填寫日期<input type="date" class="field" data-save="a322_date"></label></div>
+<label>一、回顧兩輪體驗前後，我對 ADHD 夥伴的認知有什麼轉變？<textarea class="field" rows="4" data-save="a322_q1" placeholder="可以描述原本的想法、體驗中的觀察，以及現在的理解"></textarea></label>
+<label>二、我學到至少一項可運用在日常分組的共學技巧是什麼？<textarea class="field" rows="4" data-save="a322_q2"></textarea></label>
+<label>三、未來我願意實踐的一項友善共學行動是什麼？為什麼？<textarea class="field" rows="4" data-save="a322_q3"></textarea></label>
+<label>四、還想提醒自己的一件事（選填）<textarea class="field" rows="3" data-save="a322_q4"></textarea></label>
+<div class="actions"><button class="btn light" onclick="saveAssignment('a322')">儲存草稿</button><button class="btn" onclick="exportAssignment('a322','3-2-2 個人學習反思單')">產生 PDF</button><a class="btn light" href="https://classroom.google.com/c/ODkzNzk5NzQ5NDMy?cjc=2qncllj" target="_blank" rel="noopener">前往 Classroom 繳交</a></div><p class="hint" id="a322_status"></p>
+</div></div>
+</section>
+<section id="chat" class="page">
+<div class="eyebrow">AI CO-LEARNING PARTNER</div><div class="section-head"><div><h2>AI 共學夥伴</h2><p>完整 AI 工作空間：對話紀錄、上傳教材、語音輸入、朗讀、專注計時與班級通行碼。</p></div><div class="actions" style="margin:0"><button class="btn light" onclick="coCode()">🔐 班級通行碼</button><a class="btn light" href="chat.html" target="_blank" rel="noopener">↗ 全螢幕開啟</a></div></div>
+<div class="soft" style="margin-bottom:14px"><b>使用提醒</b><p class="small">請勿輸入同學姓名、聯絡方式等個人資料。AI 提供的是共學建議，不是診斷或心理治療。</p></div>
+<div class="card" style="margin-bottom:14px"><b>選擇 AI 協助方式</b><div class="modebar" id="chatModes"><button class=active data-mode="陪我開始">陪我開始</button><button data-mode="幫我整理">幫我整理</button><button data-mode="幫我表達">幫我表達</button><button data-mode="幫我們合作">幫我們合作</button><button data-mode="幫我檢查">幫我檢查</button></div><div class="hint" id="modeHint">一次聚焦一個起步問題，提供一個可立即執行的小步驟。</div></div>
+<iframe id="coFrame" class="coframe" src="chat.html?embed=1" allow="microphone; clipboard-write" title="AI 共學夥伴"></iframe>
+</section>
+
+<section id="resources" class="page">
+<div class="eyebrow">LEARNING RESOURCES</div><div class="section-head"><div><h2>教材資源與課程設計</h2><p>把課程內容、AI 操作與課堂實作集中在同一個學習入口。</p></div></div>
+<div class="grid">
+<div class="card"><div class="num">RESOURCE 01</div><h3>AI 共學知識庫</h3><p>課程情境、三大工具及回答原則已由系統整合，學生不需要下載或上傳 JSON。</p><button class="btn ghost" onclick="go('chat')">開始使用 AI</button></div>
+<div class="card"><div class="num">RESOURCE 02</div><h3>ADHD 友善共學支持指南</h3><p>整理情境案例、合作支持策略、工具操作方式與課堂實作流程。</p><a class="btn ghost" href="ADHD友善共學支持指南.pdf" download>下載 PDF 指南</a></div>
+<div class="card"><div class="num">RESOURCE 03</div><h3>兩輪共學實作表</h3><p>可在第三單元填寫任務步驟、負責人、期限與完成狀態。</p><button class="btn ghost" onclick="go('workshop')">開啟實作表</button></div>
+</div>
+<div class="section-head"><div><h2>課程設計依據</h2><p>對應企畫書的教學脈絡與評量方式。</p></div></div>
+<div class="split"><div class="soft"><h3>教學理論</h3><ul class="bullet"><li>認知學習理論：分析情境、理解問題並尋找策略。</li><li>情境學習理論：將知識帶入真實合作任務。</li><li>Keller ARCS 動機理論：引起注意、切身相關、建立信心、獲得滿足。</li></ul></div><div class="soft"><h3>教學策略</h3><ul class="bullet"><li>體驗式學習</li><li>合作學習</li><li>討論教學法</li></ul></div></div>
+<div class="soft" style="margin-top:18px"><h3>教材使用聲明</h3><p class="small">本平台依課程教材與教學設計整理。情境案例是教學練習，不代表所有 ADHD 學生都有相同特質。</p></div>
+</section>
+</main>
+<footer class="footer">與特教生共學：消弭教育隔閡｜線上學習平台<br>理解差異不是替別人下定義，而是一起找到更好的合作方式。</footer>
+<script>
+const DATA_URL='共學小隊_AI知識庫.json'; let DB=null, activeTool='task_splitter', activeScenario=0, quizIndex=0, quizScore=0, quizDone=false, chatMode='陪我開始', pendingContext='';
+async function init(){try{const r=await fetch(DATA_URL);DB=await r.json();}catch(e){document.getElementById('tooldetail').innerHTML='<p>知識庫讀取失敗，請確認 JSON 與首頁位於同一資料夾。</p>';return;}renderTool();renderScenarios();renderQuiz();addTaskRow();initWorkspace();loadReflection();document.querySelectorAll('[data-mode]').forEach(b=>b.addEventListener('click',()=>setChatMode(b.dataset.mode))); }
+function go(id){document.querySelectorAll('.page').forEach(p=>p.classList.toggle('active',p.id===id));document.querySelectorAll('#navlinks button').forEach(b=>b.classList.toggle('active',b.dataset.page===id));window.scrollTo({top:0,behavior:'smooth'});}
+document.querySelectorAll('#navlinks button').forEach(b=>b.addEventListener('click',()=>go(b.dataset.page)));
+document.querySelectorAll('[data-tool]').forEach(b=>b.addEventListener('click',()=>{activeTool=b.dataset.tool;renderTool();}));
+function renderTool(){if(!DB)return;document.querySelectorAll('[data-tool]').forEach(b=>b.classList.toggle('active',b.dataset.tool===activeTool));let t=DB.tools.find(x=>x.id===activeTool);document.getElementById('tooldetail').innerHTML=`<div class="num">CORE FUNCTION</div><h2>${t.name}</h2><p>${t.purpose}</p><h3>建議輸入</h3><ul class="bullet">${t.input.map(x=>`<li>${x}</li>`).join('')}</ul><h3>預期輸出</h3><ul class="bullet">${t.output.map(x=>`<li>${x}</li>`).join('')}</ul><label>試著輸入你的情境<textarea id="toolText" class="field" rows="4" placeholder="輸入小組目前遇到的問題……"></textarea></label><button class="btn" onclick="useTool()">直接請 AI 協助</button><p class="hint">輸入目前的真實狀況，系統會帶入對應工具的任務說明，直接開啟 AI 對話。</p><div id="toolResult"></div>`;}
+function useTool(){let t=DB.tools.find(x=>x.id===activeTool),v=document.getElementById('toolText').value.trim();if(!v){document.getElementById('toolText').focus();return;}let mode=t.id==='kind_rephrase'?'幫我表達':t.id==='idea_organizer'?'幫我整理':'陪我開始';setChatMode(mode);quickChat('請使用「'+t.name+'」協助我。工具目標：'+t.purpose+'。我的情境是：'+v+'。請先確認必要資訊，再提供具體可執行的協助。');}
+function scenarioListHTML(i){let primary=['S02','S03','S07'];let main=DB.scenarios.map((x,j)=>({x,j})).filter(o=>primary.includes(o.x.id));let extra=DB.scenarios.map((x,j)=>({x,j})).filter(o=>!primary.includes(o.x.id));let render=arr=>arr.map(({x,j})=>`<button class="${j===i?'active':''}" onclick="showScenario(${j})"><b>${x.id}｜${x.title}</b><div class="small">${x.tag}</div></button>`).join('');return '<div class="small" style="font-weight:800;margin:4px 4px 8px">簡報三大核心示範</div>'+render(main)+'<div class="small" style="font-weight:800;margin:16px 4px 8px">延伸共學情境（沿用原有案例）</div>'+render(extra);}
+function renderScenarios(){document.getElementById('scenarioList').innerHTML=scenarioListHTML(activeScenario);showScenario(activeScenario);}
+function showScenario(i){activeScenario=i;let s=DB.scenarios[i];document.getElementById('scenarioList').innerHTML=scenarioListHTML(i);document.getElementById('scenarioDetail').innerHTML=`<span class="pill">${s.tag}</span><h3>${s.title}</h3><p>${s.situation}</p><h4>可能的合作阻礙</h4><p class="muted">${s.possible_barrier}</p><h4>可以嘗試的支持方式</h4><ul class="bullet">${s.support.map(x=>`<li>${x}</li>`).join('')}</ul><div class="soft"><b>建議工具：${s.tool}</b><p>${s.sample}</p><button class="btn" onclick="startScenarioChat(${i})">帶著這個情境和 AI 討論</button></div>`;}
+function startScenarioChat(i){let sc=DB.scenarios[i];activeScenario=i;pendingContext='課程情境：'+sc.title+'。情境描述：'+sc.situation+'。可能阻礙：'+sc.possible_barrier+'。建議工具：'+sc.tool+'。支持方式：'+sc.support.join('；');let mode=sc.tool.includes('任務拆解器')&&sc.tool.includes('蒟蒻')?'幫我們合作':sc.tool.includes('蒟蒻')?'幫我表達':sc.tool.includes('結構')?'幫我整理':'陪我開始';setChatMode(mode);quickChat('我想討論這個情境。請先用一個問題了解我們目前的狀況，再陪我找出下一步。');}
+function setChatMode(mode){chatMode=mode;document.querySelectorAll('[data-mode]').forEach(b=>b.classList.toggle('active',b.dataset.mode===mode));let hints={'陪我開始':'一次聚焦一個起步問題，提供一個可立即執行的小步驟。','幫我整理':'先接住零散想法，再分類、找出主軸並整理成架構。','幫我表達':'保留原意、期限與合理界線，協助調整成尊重且清楚的說法。','幫我們合作':'協助確認共同目標、彼此需求、分工意願與下一步，不替組員擅自決定。','幫我檢查':'檢查 AI 建議是否符合情境、是否公平、是否尊重每位組員。'};document.getElementById('modeHint').textContent=hints[mode]||'';}
+function buildAIMessage(msg){let rules=DB?.ai_response_rules||[];let tool=DB?.tools?.find(t=>msg.includes(t.name));let ctx=pendingContext;pendingContext='';let toolContext=tool?'\n【對應工具資料】\n工具名稱：'+tool.name+'。功能：'+tool.purpose+'。建議輸入：'+tool.input.join('、')+'。預期協助產出：'+tool.output.join('、')+'。':'';return '【課程 AI 共學助理設定】\n目前模式：'+chatMode+'。\n請遵守：先理解具體情境；一次最多追問一個最重要的問題；不要診斷 ADHD 或依單一行為貼標籤；避免責備語氣；提供可立即執行的小步驟，通常以 5–15 分鐘為一段；溝通改寫須保留原意、期限與合理界線；分工建議須由組員共同確認。\n課程回答原則：'+rules.join('；')+toolContext+'\n'+(ctx?'【目前選定的課程情境】\n'+ctx+'\n':'')+'【學生訊息】\n'+msg;}
+function initWorkspace(){let saved={};try{saved=JSON.parse(localStorage.getItem('colearn_workspace')||'{}')}catch(e){};document.getElementById('wsGoal').value=saved.goal||'';document.getElementById('wsStrengths').value=saved.strengths||'';document.getElementById('wsTime').value=saved.time||'';let tasks=saved.tasks||[{task:'確認報告主題與目標',owner:'全組',due:'',status:'未開始'}];document.getElementById('wsTasks').innerHTML='';tasks.forEach(t=>addWorkspaceTask(t));}
+function addWorkspaceTask(t={}){let d=document.createElement('div');d.className='taskline';d.innerHTML='<input class="field" placeholder="任務／小步驟" value="'+escapeAttr(t.task||'')+'"><input class="field" placeholder="負責人" value="'+escapeAttr(t.owner||'')+'"><input class="field" placeholder="期限" value="'+escapeAttr(t.due||'')+'"><select class="status"><option>未開始</option><option>進行中</option><option>已完成</option><option>需要協助</option></select><button class="btn light" type="button" onclick="this.parentElement.remove()">移除</button>';d.querySelector('select').value=t.status||'未開始';document.getElementById('wsTasks').appendChild(d);}
+function saveWorkspace(){let tasks=[...document.querySelectorAll('#wsTasks .taskline')].map(d=>{let x=d.querySelectorAll('input');return {task:x[0].value,owner:x[1].value,due:x[2].value,status:d.querySelector('select').value}});let data={goal:document.getElementById('wsGoal').value,strengths:document.getElementById('wsStrengths').value,time:document.getElementById('wsTime').value,tasks};localStorage.setItem('colearn_workspace',JSON.stringify(data));document.getElementById('wsStatus').textContent='已儲存於目前瀏覽器。';}
+function askAIForPlan(){let goal=document.getElementById('wsGoal').value.trim(),strengths=document.getElementById('wsStrengths').value.trim(),time=document.getElementById('wsTime').value.trim();if(!goal){document.getElementById('wsGoal').focus();return;}setChatMode('幫我們合作');quickChat('請協助我們規劃合作任務。共同目標：'+goal+'。組員自願分享的優勢與偏好：'+(strengths||'尚未整理，請先協助我們設計詢問方式')+'。可用時間：'+(time||'尚未確認')+'。請先提出一版可討論的任務拆解與分工草案，任務以 5–15 分鐘可開始的小步驟為原則，並提醒小組共同確認，不要替任何人直接決定。');}
+function saveReflection(){let data={};['ref1','ref2','ref3','ref4'].forEach(id=>data[id]=document.getElementById(id).value);localStorage.setItem('colearn_reflection',JSON.stringify(data));document.getElementById('refStatus').textContent='反思草稿已儲存在目前瀏覽器。';}
+function loadReflection(){let d={};try{d=JSON.parse(localStorage.getItem('colearn_reflection')||'{}')}catch(e){};['ref1','ref2','ref3','ref4'].forEach(id=>document.getElementById(id).value=d[id]||'');}
+function renderQuiz(){quizIndex=0;quizScore=0;quizDone=false;showQuestion();}
+function showQuestion(){let q=DB.quiz[quizIndex],box=document.getElementById('quizbox');if(quizDone){box.innerHTML=`<h3>完成檢核！</h3><div class="stat">${quizScore} / ${DB.quiz.length}</div><p>你已完成知識檢核。建議回到情境練習，將概念應用在實際合作中。</p><button class="btn" onclick="renderQuiz()">重新測驗</button>`;return;}box.innerHTML=`<div class="num">QUESTION ${quizIndex+1} / ${DB.quiz.length}</div><h3>${q.q}</h3>${q.options.map((o,i)=>`<button class="quiz-option" onclick="answerQuiz(${i})">${String.fromCharCode(65+i)}. ${o}</button>`).join('')}<div id="quizFeedback"></div>`;}
+function answerQuiz(i){let q=DB.quiz[quizIndex],fb=document.getElementById('quizFeedback');document.querySelectorAll('.quiz-option').forEach(b=>b.disabled=true);if(i===q.answer)quizScore++;fb.innerHTML=`<div class="result"><b>${i===q.answer?'回答正確':'再理解一下'}</b><p>${q.explain}</p><button class="btn" onclick="nextQuiz()">${quizIndex===DB.quiz.length-1?'查看結果':'下一題'}</button></div>`;}
+function nextQuiz(){quizIndex++;if(quizIndex>=DB.quiz.length)quizDone=true;showQuestion();}
+function addTaskRow(){let d=document.createElement('div');d.className='split';d.innerHTML='<input class="field" placeholder="步驟／工作內容"><input class="field" placeholder="負責人、期限或完成判準">';document.getElementById('taskRows').appendChild(d);}
+function addBubble(txt,who){let d=document.createElement('div');d.className='bubble '+who;d.textContent=txt;let m=document.getElementById('messages');m.appendChild(d);m.scrollTop=m.scrollHeight;}
+function quickChat(t){go('chat');document.getElementById('chatInput').value=t;sendChat();}
+async function sendChat(){let input=document.getElementById('chatInput'),msg=input.value.trim();if(!msg)return;input.value='';addBubble(msg,'user');let api='https://study-team-api.yiwen951127.workers.dev/chat';let wait='正在整理你的情境……';addBubble(wait,'ai');let bubbles=document.getElementById('messages').querySelectorAll('.bubble');let last=bubbles[bubbles.length-1];try{let r=await fetch(api,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({message:buildAIMessage(msg)})});if(!r.ok)throw new Error('API 回應 '+r.status);let data=await r.json();let answer=data.reply||data.response||data.message||data.text||JSON.stringify(data);last.textContent=answer;}catch(e){last.textContent='目前無法連線到 AI Worker。請確認 API 網址、CORS 與 Worker 的請求格式。你仍可使用下方的本機提示：\n\n'+localReply(msg);}}
+function localReply(msg){let s=msg.toLowerCase(),tool=DB.tools[0];if(/提醒|語氣|冒犯|催|怎麼說/.test(s))tool=DB.tools[1];else if(/點子|大綱|發散|整理|離題/.test(s))tool=DB.tools[2];let intro='先不要急著把這個狀況解讀成不認真或不配合。可以先確認對方實際遇到的困難，再一起決定下一步。\\n\\n';let suggestion='建議使用「'+tool.name+'」。'+tool.purpose+'\\n\\n';let steps=tool.id==='task_splitter'?'可以先寫下最終成果，再拆成 5–15 分鐘可完成的小步驟，每一步都要有明確完成判準。':tool.id==='kind_rephrase'?'可以用「共同目標＋具體狀況＋邀請選擇＋提供支持」組成訊息，保留必要期限與界線。':'先把想法全部記錄，再依主題分類，找出共同核心，最後整理成可討論的大綱。';return intro+suggestion+steps+'\\n\\n你也可以問組員：「我怎麼做，對你比較有幫助？」';}
+function copyText(t){navigator.clipboard?.writeText(t);}
+function escapeHtml(s){return s.replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));}
+function escapeAttr(s){return escapeHtml(s).replace(/`/g,'&#96;');}
+
+const CLASSROOM_URL='https://classroom.google.com/c/ODkzNzk5NzQ5NDMy?cjc=2qncllj';
+function showAssignment(id){document.getElementById('assignmentForms').style.display='block';document.querySelectorAll('.assignment-form').forEach(x=>x.style.display='none');document.getElementById('form-'+id).style.display='block';document.getElementById('assignmentTitle').textContent=({'a31':'3-1 兩輪遞進式情境體驗','a321':'3-2-1 小組焦點討論紀錄單','a322':'3-2-2 個人學習反思單'})[id];document.getElementById('assignmentDesc').textContent='填寫後可儲存草稿，或產生附有時間戳記與紀錄編號的 PDF。';loadAssignment(id);document.getElementById('assignmentForms').scrollIntoView({behavior:'smooth'});}
+function hideAssignment(){document.getElementById('assignmentForms').style.display='none';document.querySelectorAll('.assignment-form').forEach(x=>x.style.display='none');}
+function addFormTaskRow(data={}){let d=document.createElement('div');d.className='form-task';d.innerHTML='<input class="field" placeholder="任務步驟／工作內容"><input class="field" placeholder="負責人"><input class="field" placeholder="期限"><input class="field" placeholder="完成標準／狀態">';[...d.querySelectorAll('input')].forEach((x,i)=>x.value=(data.values||[])[i]||'');document.getElementById('a31Rows').appendChild(d);}
+function assignmentFields(id){return [...document.querySelectorAll('#form-'+id+' [data-save]')].map(el=>({key:el.dataset.save,value:el.type==='checkbox'?el.checked:el.value}));}
+function saveAssignment(id){let data=assignmentFields(id);let rows=id==='a31'?[...document.querySelectorAll('#a31Rows .form-task')].map(d=>({values:[...d.querySelectorAll('input')].map(x=>x.value)})):[];localStorage.setItem('assignment_'+id,JSON.stringify({data,rows,savedAt:new Date().toISOString()}));document.getElementById(id+'_status').textContent='草稿已儲存於這台裝置的瀏覽器。請記得下載 PDF 備份。';}
+function loadAssignment(id){let raw={};try{raw=JSON.parse(localStorage.getItem('assignment_'+id)||'{}')}catch(e){};let vals=Object.fromEntries((raw.data||[]).map(x=>[x.key,x.value]));document.querySelectorAll('#form-'+id+' [data-save]').forEach(el=>{let v=vals[el.dataset.save];if(v!==undefined){if(el.type==='checkbox')el.checked=!!v;else el.value=v;}});if(id==='a31'){let box=document.getElementById('a31Rows');box.innerHTML='';(raw.rows?.length?raw.rows:[{}]).forEach(addFormTaskRow);}}
+function exportAssignment(id,title){saveAssignment(id);let rows=[];let form=document.getElementById('form-'+id);form.querySelectorAll('[data-save]').forEach(el=>{let label=el.closest('label')?.childNodes[0]?.textContent?.trim()||el.dataset.save;let value=el.type==='checkbox'?(el.checked?'已勾選':'未勾選'):el.value.trim();if(value)rows.push([label,value]);});if(id==='a31'){[...document.querySelectorAll('#a31Rows .form-task')].forEach((d,i)=>{let v=[...d.querySelectorAll('input')].map(x=>x.value.trim());if(v.some(Boolean))rows.push(['任務列 '+(i+1),v.join('｜')]);});}
+let stamp=new Date(),time=stamp.toLocaleString('zh-TW',{hour12:false}),code='CL-'+stamp.getFullYear()+String(stamp.getMonth()+1).padStart(2,'0')+String(stamp.getDate()).padStart(2,'0')+'-'+Math.random().toString(36).slice(2,7).toUpperCase();let esc=x=>String(x).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));let html='<!doctype html><html lang="zh-Hant"><meta charset="utf-8"><title>'+esc(title)+'</title><style>body{font-family:"Noto Sans TC","Microsoft JhengHei",sans-serif;color:#263247;line-height:1.75;margin:38px}h1{font-size:24px;border-bottom:2px solid #526d9b;padding-bottom:12px}.meta{color:#65718a;font-size:12px;margin-bottom:24px}.item{margin:18px 0;break-inside:avoid}.label{font-weight:700;margin-bottom:4px}.value{white-space:pre-wrap;border-bottom:1px solid #d9deea;padding:7px 0;min-height:24px}.foot{margin-top:42px;border-top:1px solid #ddd;padding-top:12px;color:#7b8492;font-size:11px}@page{size:A4;margin:18mm}</style><body><h1>'+esc(title)+'</h1><div class="meta">課程：與特教生共學：消弭教育隔閡<br>產生時間：'+esc(time)+'<br>學習紀錄編號：'+esc(code)+'</div>'+(rows.length?rows.map(r=>'<div class="item"><div class="label">'+esc(r[0])+'</div><div class="value">'+esc(r[1])+'</div></div>').join(''):'<p>尚未填寫內容。</p>')+'<div class="foot">本文件由學習者自行填寫並產生，時間與編號僅供個人整理及辨識，不代表教師審核、正式成績或官方認證。若課程要求於 Google Classroom 繳交，請另行提交本 PDF 或完成教師指定表單。</div><script>window.onload=()=>setTimeout(()=>window.print(),300)<\/script></body></html>';let w=window.open('','_blank');if(!w){alert('瀏覽器封鎖了彈出視窗，請允許此網站開啟視窗後再試。');return;}w.document.open();w.document.write(html);w.document.close();}
+
+init();
+</script>
+<script>
+(()=>{const $=q=>document.querySelector(q);const co=()=>{try{return $('#coFrame').contentWindow.CoLearn}catch(e){return null}};
+const _s=setChatMode;setChatMode=m=>{_s(m);co()?.setMode(m)};
+quickChat=t=>{go('chat');const ctx=pendingContext;pendingContext='';let n=0;(function run(){const c=co();if(c)c.send(t,{mode:chatMode,context:ctx,fresh:true});else if(n++<30)setTimeout(run,300)})()};
+window.coCode=()=>co()?.openCode();
+const ST=[['u1a','單元一 1-1　認識 ADHD 特質與迷思','learn'],['u1b','單元一 1-2　看訪談並完成同理心反思','learn'],['u2a','單元二　認識三大 AI 工具與功能配對','tools'],['u2b','單元二　情境練習與知識檢核','scenarios'],['u3a','單元三　兩輪共學實作與分工表','workshop'],['u3b','單元三　焦點討論與個人學習反思','assignments']];
+let pg={};try{pg=JSON.parse(localStorage.colearn_progress||'{}')}catch(e){}
+function drawPg(){$('#steps').innerHTML=ST.map(([k,t,p])=>`<label class="step${pg[k]?' done':''}"><input type="checkbox" data-k="${k}" ${pg[k]?'checked':''}><span>${t}<br><a href="#" data-go="${p}" class="small">前往 →</a></span></label>`).join('');const n=ST.filter(x=>pg[x[0]]).length;$('#pgText').textContent=n+' / '+ST.length;$('#pgBar').style.width=n/ST.length*100+'%'}
+$('#steps').addEventListener('click',e=>{const a=e.target.closest('[data-go]');if(a){e.preventDefault();go(a.dataset.go);return}const c=e.target.closest('input[data-k]');if(c){pg[c.dataset.k]=c.checked;try{localStorage.colearn_progress=JSON.stringify(pg)}catch(x){}drawPg()}});drawPg();
+try{$('#empathy').value=localStorage.colearn_empathy||''}catch(e){}
+$('#empSave').onclick=()=>{try{localStorage.colearn_empathy=$('#empathy').value;$('#empSt').textContent='已儲存在此瀏覽器。'}catch(e){$('#empSt').textContent='儲存失敗。'}};
+const M=[['組員已經開始做簡報，但我一直看著空白文件，不知道從哪裡開始。',0],['大家點子很多，討論一直離題，最後抓不到重點。',2],['我想提醒組員進度，又怕對方覺得被責備。',1]],TN=['任務拆解器','友善蒟蒻翻譯','思緒結構整理器'];let hit=0,did=new Set();
+$('#matchBox').innerHTML='<div class="num">FUNCTION MATCH</div><h3>功能配對小測驗</h3><p class="muted">為每個情境選出最適合的 AI 功能，3 題至少答對 2 題。</p>'+M.map((m,i)=>`<div class="soft" style="margin:10px 0"><p>${i+1}. ${m[0]}</p><div class="modebar">${TN.map((t,j)=>`<button data-q="${i}" data-a="${j}">${t}</button>`).join('')}</div><p class="hint" id="mf${i}"></p></div>`).join('')+'<p id="matchRes" class="hint"></p>';
+$('#matchBox').addEventListener('click',e=>{const b=e.target.closest('[data-q]');if(!b)return;const q=+b.dataset.q,a=+b.dataset.a;if(did.has(q))return;did.add(q);const ok=a===M[q][1];if(ok)hit++;b.classList.add(ok?'ok':'no');$('#mf'+q).textContent=ok?'✔ 正確':'✘ 較適合「'+TN[M[q][1]]+'」';if(did.size===3)$('#matchRes').textContent='答對 '+hit+' / 3　'+(hit>=2?'通過！':'再看一次上方示範，重新整理頁面即可再試。')});
+})();
+</script>
+</body></html>
