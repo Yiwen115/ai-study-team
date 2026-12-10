@@ -310,7 +310,7 @@ $('#futSave').onclick=()=>{const a=$('#futBtns .active');if(!a){$('#futSt').text
 (()=>{const $=q=>document.querySelector(q),esc=x=>String(x).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const CLU="https://classroom.google.com/c/ODkzNzk5NzQ5NDMy?cjc=2qncllj";
 /* 影片：可填 YouTube／Google Drive 連結；留空則找同層 mp4 */
-const VIDEO_URLS={interview:'',task:'',ideas:'',tone:''},VF={interview:'interview.mp4',task:'demo-task.mp4',ideas:'demo-ideas.mp4',tone:'demo-tone.mp4'};
+const VIDEO_URLS={interview:'https://drive.google.com/file/d/1lrWR3fsLeiy1fCa3BX6Bznl9vDo8CLRa/view?usp=drivesdk',task:'',ideas:'',tone:''},VF={interview:'interview.mp4',task:'demo-task.mp4',ideas:'demo-ideas.mp4',tone:'demo-tone.mp4'};
 function vhtml(k){const u=VIDEO_URLS[k]||'';let m;if(u){if(m=u.match(/(?:youtube\.com\/watch\?v=|youtu\.be\/)([\w-]{6,})/))return `<iframe class="vframe" src="https://www.youtube.com/embed/${m[1]}" allowfullscreen loading="lazy"></iframe>`;if(m=u.match(/drive\.google\.com\/file\/d\/([\w-]+)/))return `<iframe class="vframe" src="https://drive.google.com/file/d/${m[1]}/preview" allowfullscreen loading="lazy"></iframe>`}
 return `<video class="vframe" controls preload="metadata" src="${esc(u||VF[k])}" onerror="this.outerHTML='<div class=vph>🎬 影片位置<br><small>將影片命名為 ${VF[k]} 放在網站根目錄，或在 index.html 的 VIDEO_URLS 填入 YouTube／Drive 連結</small></div>'"></video>`}
 document.querySelectorAll('[data-video]').forEach(e=>e.innerHTML=vhtml(e.dataset.video));
