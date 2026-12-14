@@ -99,9 +99,9 @@ main{max-width:1180px;margin:auto;padding:34px 24px 80px}.page{display:none}.pag
 <div class="card"><h3>提醒進度怕冒犯組員</h3><p>將指責式句子轉為共同目標、具體需求與支持邀請。</p><span class="pill">友善蒟蒻翻譯</span></div>
 </div>
 <div class="section-head"><div><h2>三大情境示範</h2><p>以「SDGs 永續校園減碳提案」為例。</p></div></div>
-<div class="grid"><div class="card"><div class="num">示範一 · 任務拆解器</div><h3>把「不知道怎麼開始」拆成下一步</h3><div class="flow"><span>列出想改善的校園問題</span><span>找兩個可觀察數據</span><span>選定一個切入點</span><span>寫出一句主張</span></div><div data-video="task"></div></div>
-<div class="card"><div class="num">示範二 · 思緒結構整理器</div><h3>把發散點子變成大綱</h3><p class="muted">綠屋頂、垃圾分類宣導、校園節電挑戰賽、節能設備汰換、數據追蹤公開……</p><div class="flow"><span>問題</span><span>方案</span><span>執行</span><span>成效</span></div><div data-video="ideas"></div></div>
-<div class="card"><div class="num">示範三 · 友善蒟蒻翻譯</div><h3>提醒進度也保留尊重</h3><div class="bad-s">你怎麼還沒做？</div><p class="small">可能讓對方感到被責備、焦慮，甚至想逃避</p><div class="good-s">我們打算今天先把大綱定下來，你要不要先挑一塊比較好下手的？卡住的話我們可以一起順一下！</div><div data-video="tone"></div></div></div>
+<div class="grid"><div class="card"><div class="num">示範一 · 任務拆解器</div><h3>把「不知道怎麼開始」拆成下一步</h3><div class="flow"><span>列出想改善的校園問題</span><span>找兩個可觀察數據</span><span>選定一個切入點</span><span>寫出一句主張</span></div></div>
+<div class="card"><div class="num">示範二 · 思緒結構整理器</div><h3>把發散點子變成大綱</h3><p class="muted">綠屋頂、垃圾分類宣導、校園節電挑戰賽、節能設備汰換、數據追蹤公開……</p><div class="flow"><span>問題</span><span>方案</span><span>執行</span><span>成效</span></div></div>
+<div class="card"><div class="num">示範三 · 友善蒟蒻翻譯</div><h3>提醒進度也保留尊重</h3><div class="bad-s">你怎麼還沒做？</div><p class="small">可能讓對方感到被責備、焦慮，甚至想逃避</p><div class="good-s">我們打算今天先把大綱定下來，你要不要先挑一塊比較好下手的？卡住的話我們可以一起順一下！</div></div></div>
 <div class="card" id="matchBox" style="margin-top:18px"></div><div class="card" id="pickBox" style="margin-top:18px"></div>
 </section>
 
@@ -310,7 +310,7 @@ $('#futSave').onclick=()=>{const a=$('#futBtns .active');if(!a){$('#futSt').text
 (()=>{const $=q=>document.querySelector(q),esc=x=>String(x).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const CLU="https://classroom.google.com/c/ODkzNzk5NzQ5NDMy?cjc=2qncllj";
 /* 影片：可填 YouTube／Google Drive 連結；留空則找同層 mp4 */
-const VIDEO_URLS={interview:'https://drive.google.com/file/d/1lrWR3fsLeiy1fCa3BX6Bznl9vDo8CLRa/view?usp=drivesdk',task:'',ideas:'',tone:''},VF={interview:'interview.mp4',task:'demo-task.mp4',ideas:'demo-ideas.mp4',tone:'demo-tone.mp4'};
+const VIDEO_URLS={interview:'https://drive.google.com/file/d/1lrWR3fsLeiy1fCa3BX6Bznl9vDo8CLRa/view?usp=drivesdk'},VF={interview:'interview.mp4'};
 function vhtml(k){const u=VIDEO_URLS[k]||'';let m;if(u){if(m=u.match(/(?:youtube\.com\/watch\?v=|youtu\.be\/)([\w-]{6,})/))return `<iframe class="vframe" src="https://www.youtube.com/embed/${m[1]}" allowfullscreen loading="lazy"></iframe>`;if(m=u.match(/drive\.google\.com\/file\/d\/([\w-]+)/))return `<iframe class="vframe" src="https://drive.google.com/file/d/${m[1]}/preview" allowfullscreen loading="lazy"></iframe>`}
 return `<video class="vframe" controls preload="metadata" src="${esc(u||VF[k])}" onerror="this.outerHTML='<div class=vph>🎬 影片位置<br><small>將影片命名為 ${VF[k]} 放在網站根目錄，或在 index.html 的 VIDEO_URLS 填入 YouTube／Drive 連結</small></div>'"></video>`}
 document.querySelectorAll('[data-video]').forEach(e=>e.innerHTML=vhtml(e.dataset.video));
