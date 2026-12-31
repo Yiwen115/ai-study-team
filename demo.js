@@ -39,7 +39,7 @@ var st=document.createElement("style");st.textContent=[
 ].join("\n");document.head.appendChild(st);
 
 var home=document.getElementById("home");if(!home)return;
-var sec=document.createElement("section");sec.className="demo-front";sec.id="demoFront";
+var sec=document.createElement("section");sec.className="page active";sec.id="demo";
 sec.innerHTML=
 '<div class="demo-grid"><div data-aos="fade-up">'+
 '<div class="demo-kicker">期末報告 DEMO｜3分鐘看懂</div>'+
@@ -61,7 +61,12 @@ sec.innerHTML=
 '<div class="phone-body" id="demoChat"></div>'+
 '<div class="demo-tabs" id="demoTabs"></div>'+
 '</div></div></div></div>';
-home.insertBefore(sec,home.firstChild);
+sec.querySelector(".demo-grid").classList.add("demo-front");
+home.classList.remove("active");home.parentNode.insertBefore(sec,home);
+var nav=document.getElementById("navlinks");
+if(nav){nav.querySelectorAll("button").forEach(function(b){b.classList.remove("active")});
+var nb=document.createElement("button");nb.textContent="Demo";nb.dataset.page="demo";nb.className="active";
+nb.onclick=function(){if(window.go)go("demo")};nav.insertBefore(nb,nav.firstChild)}
 
 var chat=document.getElementById("demoChat"),tabs=document.getElementById("demoTabs"),timers=[];
 function clearTimers(){timers.forEach(clearTimeout);timers=[]}
