@@ -375,4 +375,5 @@ function drawG(){$('#gList').innerHTML=G.map((g,i)=>(GH[i]?`<div class="ghd">${G
 $('#gList').addEventListener('click',e=>{const a=e.target.closest('[data-gg]');if(a){e.preventDefault();go(a.dataset.gg);return}const c=e.target.closest('input[data-g]');if(c){gd[c.dataset.g]=c.checked;try{localStorage.colearn_guide=JSON.stringify(gd)}catch(x){}drawG()}});drawG();
 })();
 </script>
+<script src="demo.js"></script>
 </body></html>
