@@ -55,7 +55,7 @@ sec.innerHTML=
 '<div class="demo-actions"><button class="demo-btn" id="demoPlay">開始Demo</button>'+
 '<button class="demo-btn light" onclick="go(\'tools\')">試AI共學工具</button>'+
 '<a class="demo-btn light" href="https://line.me/R/ti/p/@996nwhbv" target="_blank" rel="noopener">加LINE共學小幫手</a></div>'+
-'<p class="demo-note">右邊是示意資料的流程模擬，正式LINE版串接Gemini，網站三工具為前端規則式，AI共學夥伴為生成式入口，開源元件使用Lucide與AOS</p>'+
+
 '</div><div data-aos="fade-up" data-aos-delay="120"><div class="phone"><div class="phone-screen">'+
 '<div class="phone-head"><div class="phone-ava"><i data-lucide="brain"></i></div><div><b>共學小幫手</b><span>小組群組・平常安靜記錄</span></div></div>'+
 '<div class="phone-body" id="demoChat"></div>'+
